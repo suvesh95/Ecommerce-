@@ -1,6 +1,9 @@
 # 💳 Ecommerce Payment App
 
 A simple multi-step payment web application built with **PHP + MySQL**.
+# Ecommerce Payment App
+A simple multi-step payment web application built with PHP + MySQL.
+**Live Repository:** [GitHub Link] (https://github.com/suvesh95/Ecommerce-)
 
 ## 🚀 Features
 - User Signup (username, email, password, confirm password)
